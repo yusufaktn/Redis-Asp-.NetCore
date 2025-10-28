@@ -1,0 +1,6 @@
+@Net8.Redis_HostAddress = http://localhost:5069
+
+GET {{Net8.Redis_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
